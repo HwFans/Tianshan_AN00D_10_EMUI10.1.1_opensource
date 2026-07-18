@@ -1,0 +1,5 @@
+config HUAWEI_ADAPTER
+        bool "huawei_adapter"
+        default n
+
+source "drivers/huawei_platform/power/adapter/adapter_protocol/Kconfig"

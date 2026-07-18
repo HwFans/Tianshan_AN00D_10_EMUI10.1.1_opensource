@@ -1,0 +1,4 @@
+
+source "drivers/huawei_platform/power/hardware_monitor/water_detect/Kconfig"
+
+source "drivers/huawei_platform/power/hardware_monitor/soc_decimal/Kconfig"
